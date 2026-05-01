@@ -1,0 +1,36 @@
+The push refers to repository [docker.io/philippedesouzaaraujo/adoption-api]
+
+
+# Adoption API
+
+## 📌 Descripción
+
+API REST para gestión de adopciones desarrollada con Node.js, Express y Docker.
+
+## ⚙️ Instalación
+
+```bash
+npm install
+node server.js
+```
+
+## 🧪 Tests
+
+```bash
+npm test
+```
+
+## 🐳 Docker
+
+```bash
+docker pull philippedesouzaaraujo/adoption-api:1.0
+docker run -p 3000:3000 philippedesouzaaraujo/adoption-api:1.0
+```
+
+## 📚 Documentación Swagger
+
+http://localhost:3000/api-docs
+
+## 🔗 Docker Hub
+
+https://hub.docker.com/r/philippedesouzaaraujo/adoption-api
